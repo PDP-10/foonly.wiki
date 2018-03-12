@@ -1,1 +1,1 @@
-Placeholder.
+Designed in the early 70s.  Never built.
