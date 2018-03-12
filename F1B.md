@@ -1,6 +1,6 @@
->     STANFORD COMMISSIONS COMPUTER TO REPLACE LARGE DEC-20'S.
+> STANFORD COMMISSIONS COMPUTER TO REPLACE LARGE DEC-20'S.
 > 
->     STANFORD -- Stanford University is negotiating with a small Silicon
+> STANFORD -- Stanford University is negotiating with a small Silicon
 > Valley company to build large computers to replace the ubiquitous
 > DECSYSTEM-20s now "orphaned" by their manufacturer, Digital Equipment Corp.
 > (DEC).
