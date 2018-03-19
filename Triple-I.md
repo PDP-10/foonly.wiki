@@ -7,3 +7,5 @@ Unlike MAGI, who used basic geometrical shapes when creating the graphics such a
 When creating the images, they used a digitizing tablet that was approximately 4' x 6' and used the one-of-a-kind Foonly F-1, the fastest PD-10 computer ever built, to generate all of their graphics. The F-1 was roughly 10x the speed of a KA-10. 
 
 The F-1 was designed by by Dave Poole, Phil Pettit, and Jack Holloway, and built at Triple-I in Culver City. 
+
+Source: http://www.tron-sector.com/articles/view.aspx?id=30
