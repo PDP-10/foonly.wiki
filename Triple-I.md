@@ -9,3 +9,7 @@ When creating the images, they used a digitizing tablet that was approximately 4
 The F-1 was designed by by Dave Poole, Phil Pettit, and Jack Holloway, and built at Triple-I in Culver City. 
 
 Source: http://www.tron-sector.com/articles/view.aspx?id=30
+
+> Triple-I uses a system called ASAS (Actor/Scriptor Animation System), a vector graphics method which utilizes polygons to create complex shapes like the face of the MCP as it gives its commands to Sark. This system uses a vector plotter to trace drawn images into a Foonly F1 computer, a cheaper variant of the PDP-10. These are then generated on a FR80 film recorder manufactured by the company. 
+
+Source: http://thedoteaters.com/?bitstory=games-on-film-i-tron&page=3
